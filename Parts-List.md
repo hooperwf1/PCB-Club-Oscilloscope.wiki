@@ -1,0 +1,3 @@
+Processor:
+STM32MP131DAG7
+
